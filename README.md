@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Abdulatif (Abu)
 
-<!--
-**abdulatifabdirafikov00-collab/abdulatifabdirafikov00-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring DevOps Engineer
 
-Here are some ideas to get you started:
+I'm learning DevOps and building my skills step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies I'm Learning
+- Linux
+- Git & GitHub
+- Docker
+- CI/CD
+- Bash
+
+## 🎯 My Goals
+- Become a Professional DevOps Engineer
+- Build real-world projects
+- Improve my Linux and Docker skills
+
+## 📂 My Projects
+- [CI-CD-journey](https://github.com/abdulatifabdirafikov00-collab/CI-CD-journey)
+
+## 📫 About Me
+- Name: Abdulatif
+- Role: DevOps Student
+- Focus: DevOps & Automation
+
+**Learning every day. Building my future.** 💻
